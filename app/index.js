@@ -14,7 +14,7 @@ import { useRouter } from 'expo-router';
 import GameCard from '../components/GameCard';
 import NavBar from '../components/NavBar';
 import LinkBar from '../components/LinkBar';
-import { appColors } from '../constants/appColors';
+import appColors from '../constants/appColors';
 // 1. Import local JSON data directly
 
 export default function App() {

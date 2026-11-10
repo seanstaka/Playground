@@ -1,6 +1,8 @@
 import { Link } from 'expo-router';
 import { StyleSheet, Text, Pressable } from 'react-native';
 
+import appColors from '../constants/appColors';
+
 
 export default function LinkButton({btnTitle, linkPath}) {
   return (
@@ -15,7 +17,7 @@ export default function LinkButton({btnTitle, linkPath}) {
 
 const styles = StyleSheet.create({
   btn: {
-    backgroundColor: '#f0387e',
+    backgroundColor: appColors.secondary,
     justifyContent: 'center',
     alignItems: 'center',
     paddingVertical: 12,
