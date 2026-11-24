@@ -9,6 +9,7 @@ const LinkBar = () => {
             <LinkButton linkPath='/about' btnTitle="About"/>
             <LinkButton linkPath='/gifs' btnTitle="GIFS"/>
             <LinkButton linkPath='/weather' btnTitle="Weather"/>
+            <LinkButton linkPath='/particles' btnTitle="Particles"/>
         </View>
     );
 }
