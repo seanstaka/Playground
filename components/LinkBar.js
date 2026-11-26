@@ -6,7 +6,7 @@ const LinkBar = () => {
     return (
         <View style={styles.container}>
             <LinkButton linkPath='/' btnTitle="Home"/>
-            <LinkButton linkPath='/about' btnTitle="About"/>
+            <LinkButton linkPath='/pokemon' btnTitle="Pokemon"/>
             <LinkButton linkPath='/gifs' btnTitle="GIFS"/>
             <LinkButton linkPath='/weather' btnTitle="Weather"/>
             <LinkButton linkPath='/particles' btnTitle="Particles"/>
